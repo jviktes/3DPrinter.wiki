@@ -1,0 +1,1 @@
+a tady jsou dertialy
