@@ -8,3 +8,14 @@ Software (free) pro návrh:
 
 [Detaily](https://github.com/jviktes/3DPrinter/wiki/Detaily)
 
+Původní výběr tiskárny:
+
+https://www.gearbest.com/3d-printers-3d-printer-kits/pp_009954647322.html?wid=1101231#anchorGoodsReviews
+
+http://support.gearbest.com/ticket/ticket/ticket-list?key=T21030500086
+
+https://user.gearbest.com/index?lang=en&utm_campaign=GB_GB_orderShippedOut_210114&utm_medium=email&utm_source=email_sys#/order/detail?sn=21011200952314496170
+
+-4 688,89 = 174.36 EUR 
+nyní: 210.82 USD = 4633.84 Cz = budu škodný 55Kč
+
